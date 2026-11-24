@@ -1,0 +1,30 @@
+"Gene","Annotation","Group_B_Single_Pres","Group_B_Single_Pct","Group_C_Dual_Pres","Group_C_Dual_Pct","Odds_Ratio","P_Value","FDR"
+"topB_3~~~topB_2~~~topB_1","DNA topoisomerase 3",3,6,178,74.5,45.08,2.48343570297099e-20,1.40709209261515e-18
+"traC","Protein TraC",3,6,178,74.5,45.08,2.48343570297099e-20,1.40709209261515e-18
+"dsbC~~~dsbC_1","putative thiol:disulfide interchange protein DsbC",3,6,178,74.5,45.08,2.48343570297099e-20,1.40709209261515e-18
+"yhaV","Ribonuclease toxin YhaV",3,6,177,74.1,44.11,4.29570882021452e-20,1.84641415324048e-18
+"parA_2","Chromosome partitioning protein ParA",3,6,177,74.1,44.11,4.29570882021452e-20,1.84641415324048e-18
+"prtR_1","HTH-type transcriptional regulator PrtR",32,64,53,22.2,0.16,2.32644074476342e-08,6.37342502933539e-07
+"ybcO","hypothetical protein;Putative nuclease YbcO",48,96,143,59.8,0.06,5.78776931306077e-08,1.51883251552216e-06
+"group_676","hypothetical protein;Outer membrane protein H.8",8,16,134,56.1,6.66,1.36118279041398e-07,3.46268234336944e-06
+"prtR_2","HTH-type transcriptional regulator PrtR",47,94,142,59.4,0.09,4.35355317497217e-07,1.07459485794115e-05
+"dnaB_1~~~dnaC_1","Replicative DNA helicase;hypothetical protein",47,94,143,59.8,0.1,8.57142531269871e-07,2.03510126710075e-05
+"pilE_4~~~pilE_3~~~pilE_2~~~pilE_8~~~pilE_5~~~pilE1_1~~~pilE_7~~~pilE_1","hypothetical protein;Fimbrial protein;Type IV major pilin protein PilE1",22,44,30,12.6,0.18,1.5670563725889e-06,3.65109489426554e-05
+"vapD_2","Endoribonuclease VapD",2,4,83,34.7,12.7,1.98867898463721e-06,4.59053398953756e-05
+"prtR","hypothetical protein;HTH-type transcriptional regulator PrtR",4,8,93,38.9,7.29,1.07927071012042e-05,0.000226102679019344
+"tufA~~~tufA_1","Elongation factor Tu;hypothetical protein",48,96,167,69.9,0.1,2.6713083414122e-05,0.000532765735611249
+"piiC_5~~~piiC_1~~~piiC_6~~~piiC_4~~~piiC_7~~~piiC_8~~~piiC_2~~~piiC_3","Outer membrane protein P.IIC;hypothetical protein",21,42,36,15.1,0.25,5.45092542750033e-05,0.00105342303029134
+"piiC_1~~~piiC_8~~~piiC_3~~~piiC_10~~~piiC_2~~~piiC_7~~~piiC_4~~~piiC_6~~~piiC_9~~~piiC_5","Outer membrane protein P.IIC;hypothetical protein",8,16,107,44.8,4.24,0.000112783791054023,0.00202280569135021
+"piiC_3~~~piiC_10~~~piiC_2~~~piiC_7~~~piiC_9~~~piiC_4~~~piiC_1~~~piiC_6~~~piiC_8~~~piiC_5","Outer membrane protein P.IIC;hypothetical protein",8,16,104,43.5,4.03,0.000207103043868914,0.0035122985603075
+"adhA","Alcohol dehydrogenase 1",1,2,51,21.3,13.23,0.000412099510324905,0.00662815534993541
+"piiC_2~~~piiC_4~~~piiC_7","hypothetical protein;Outer membrane protein P.IIC",1,2,50,20.9,12.9,0.000426902684422332,0.00677877956856608
+"ybcJ","hypothetical protein;Putative RNA-binding protein YbcJ",48,96,179,74.9,0.12,0.000474364754584325,0.00739119583236701
+"group_670","HTH-type transcriptional regulator PrtR;hypothetical protein",9,18,103,43.1,3.44,0.000756348554733958,0.0112236723032843
+"dnaC_2~~~dnaC","hypothetical protein;DNA replication protein DnaC",50,100,201,84.1,0,0.000804315038490921,0.0117950434762227
+"piiC_2~~~piiC_1~~~piiC_9~~~piiC_3~~~piiC_6~~~piiC_4~~~piiC_5~~~piiC_7~~~piiC_8","hypothetical protein;Outer membrane protein P.IIC",35,70,104,43.5,0.33,0.0009465737829078,0.013719816516216
+"pilE_4~~~pilE_1~~~pilE_3~~~pilE_6~~~pilE1_4~~~pilE_5~~~pilE_2","Fimbrial protein;hypothetical protein;Type IV major pilin protein PilE1",34,68,104,43.5,0.36,0.0018075365923217,0.0253156669924606
+"pilE_5~~~pilE_12~~~pilE_8~~~pilE_4~~~pilE_2~~~pilE_7~~~pilE_3~~~pilE_1~~~pilE_6~~~pilE1_2~~~pilE1_5~~~pilE_9","hypothetical protein;Fimbrial protein;Type IV major pilin protein PilE1",17,34,34,14.2,0.32,0.0018596646450959,0.025900245587844
+"mobA_1","Mobilization protein A;hypothetical protein",41,82,141,59,0.32,0.00206721635161767,0.0283163206845212
+"tetM","Tetracycline resistance protein TetM from transposon TnFO1;Tetracycline resistance protein TetM from transposon Tn916",41,82,228,95.4,4.52,0.00256905656507775,0.0348079240040154
+"bla","Beta-lactamase TEM-12;Beta-lactamase TEM",42,84,149,62.3,0.32,0.00295630095485244,0.0392024376619528
+"tnpR~~~tnpR_2","Transposon Tn3 resolvase",42,84,149,62.3,0.32,0.00295630095485244,0.0392024376619528
