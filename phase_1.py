@@ -90,7 +90,7 @@ print(f"\nMaster Metadata shape: {master_metadata.shape}")
 
 # Save this for Phase 2 & 3
 master_metadata.to_csv(base_dir / "Phase1_Master_Metadata.csv", index=False)
-print(f"✓ Saved master metadata to Phase1_Master_Metadata.csv")
+print(f" Saved master metadata to Phase1_Master_Metadata.csv")
 
 
 # 5. GENERATE THE CLEAN PHASE 1 TABLE (Exact Counts)
@@ -113,7 +113,7 @@ for gene_base in island_genes:
     exact_cols = find_gene_columns(gene_base, master_metadata.columns)
     
     if not exact_cols:
-        print(f"⚠️ Gene {gene_base} not found in matrix.")
+        print(f" Gene {gene_base} not found in matrix.")
         continue
         
     # Use the first matching column (or sum them if it's a multi-copy family)
